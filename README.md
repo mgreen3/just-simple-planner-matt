@@ -7,6 +7,7 @@ Personal fork of [Just Simple Planner](https://github.com/davidhurtadoai/just-si
 - **Threads work with TaskNotes projects:** a `thread` list (TaskNotes' format) uses its first item, threads are saved as a one-item list, and links are written as short links.
 - **Context dropdown** in the New/Edit entry dialog, saved to TaskNotes' `contexts` property.
 - **New entries** get `taskSourceType: taskNotes` and `status: open`.
+- **Completed entries** (any TaskNotes status marked as completed, such as `done`) show a ✓ before the title and are faded, like in TaskNotes.
 - **Card colors:** background tinted by context (colors come from the TaskNotes Context Colors plugin), stripe in the thread color; grey when there is no context.
 
 The context list and new-entry defaults are in the `JSP_MY` block at the top of `main.js`.
