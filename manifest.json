@@ -1,7 +1,7 @@
 {
   "id": "just-simple-planner-matt",
   "name": "Just Simple Planner (Matt)",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "minAppVersion": "1.10.2",
   "description": "Personal fork of Just Simple Planner: TaskNotes project threads, a Context dropdown, context-colored cards and TaskNotes defaults on new entries.",
   "author": "Matt Green (fork of David Hurtado's Just Simple Planner)",
